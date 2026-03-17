@@ -1,0 +1,84 @@
+body{
+    background-color: rgb(30, 7, 51); ;
+     border: solid 50px;
+    border-radius: 50px;
+    }
+
+h1{
+    color: red;
+    }
+
+#verses{
+    border: solid 20px ;
+    border-radius: 20px;
+    border-color: black;
+    color: red;
+    background-color: azure;
+    margin-right: 990px;
+    }
+
+#chorus{
+     border: solid 20px ;
+    border-radius: 20px;
+    border-color: black;
+    color: red;
+    background-color: azure;
+    margin-right: 990px;
+    }
+
+#verse{
+    border: solid 20px ;
+    border-radius: 20px;
+    border-color: black;
+    color: red;
+    background-color: azure;
+    margin-right: 990px;
+    }
+
+#choruss{
+    border: solid 20px ;
+    border-radius: 20px;
+    border-color: black;
+    color: red;
+    background-color: azure;
+    margin-right: 990px;
+    }
+
+#brigde{
+    border: solid 20px ;
+    border-radius: 20px;
+    border-color: black;
+    color: red;
+    background-color: azure;
+    margin-right: 990px;
+    }
+
+#three{
+    border: solid 20px ;
+    border-radius: 20px;
+    border-color: black;
+    color: red;
+    background-color: azure;
+    margin-right: 990px;
+    }
+
+#choruse{
+    border: solid 20px ;
+    border-radius: 20px;
+    border-color: black;
+    color: red;
+    background-color: azure;
+    margin-right: 990px;
+    }
+h2{
+    color: red;
+    }
+
+ a{
+        
+        color: azure;
+        background-color: black;
+        border: solid 0px;
+        font-weight: 30px;
+        font-size: 50px;
+}
